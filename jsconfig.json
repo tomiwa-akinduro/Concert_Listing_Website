@@ -3,7 +3,13 @@
 {
   "compilerOptions": {
     "checkJs": true,
-    "jsx": "react-jsx"
+    "jsx": "react-jsx",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "target": "ES2022",
+    // Lets VSCode know about test globals (describe, it, expect) and
+    // testing-library matchers (toBeInTheDocument etc.)
+    "types": ["vitest/globals", "@testing-library/jest-dom"]
   },
-  "exclude": ["node_modules", "**/node_modules/*"]
+  "exclude": ["node_modules", "**/node_modules/*", "dist"]
 }

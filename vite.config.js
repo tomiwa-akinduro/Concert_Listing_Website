@@ -1,7 +1,9 @@
-import { defineConfig } from "vite";
+// Importing from "vitest/config" (rather than "vite") gives editor
+// autocompletion for the `test` options below.
+import { defineConfig } from "vitest/config";
 import react from "@vitejs/plugin-react";
 
-// https://vitejs.dev/config/
+// https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
   test: {
