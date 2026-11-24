@@ -4,12 +4,15 @@ This is a simple template for a React application.
 
 This template uses:
 
-- [Vite](https://vitejs.dev/) for bundling and running the dev server.
+- [Vite](https://vite.dev/) for bundling and running the dev server.
 - [Vitest](https://vitest.dev/) for testing, along with
   [React Testing Library](https://testing-library.com/docs/react-testing-library/intro/)
 - [ESLint](https://eslint.org/) for linting
 
 ## Installation
+
+You will need [Node.js](https://nodejs.org/) version 24.15 or later. Run
+`node --version` to check.
 
 To create a fresh copy of this project, clone the repository, then remove it's
 git history:

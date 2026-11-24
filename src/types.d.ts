@@ -1,11 +1,3 @@
-// This file tells vscode to treat .svg and .png files as strings,
-// preventing errors when importing them in components.
-declare module "*.svg" {
-  const content: string;
-  export default content;
-}
-
-declare module "*.png" {
-  const content: string;
-  export default content;
-}
+// This file tells VSCode about Vite-specific features, such as importing
+// images (.png, .svg etc.) and CSS files from components.
+/// <reference types="vite/client" />
