@@ -1,14 +1,14 @@
 import "/src/Gig.css"
 
-const Gig = () => {
+const Gig = (props) => {
     return (
     <>
     <div className="gig-card">
-    <h3 className="gig-artist">Nemzzz</h3>
-    <img className="gig-image" src="https://www.moshtix.com.au/uploads/bfff56c8-0dce-4c7c-920b-dec2763b0cf6x600x600"/>
-    <p className="gig-description">The Locked In Tour is Manchester rapper Nemzzz's 22-date headline run across Europe and the UK in support of his 17-track mixtape Locked In</p>
-    <p className="gig-date-time">Date: 03/12/2026. Time: 19:00</p>
-    <p className="gig-location">Location: O2 Institute Birmingham, UK</p>
+    <h3 className="gig-artist"> { props.name } </h3>
+    <img className="gig-image" src={ props.image }></img>
+    <p className="gig-description"> { props.description } </p>
+    <p className="gig-date-time"> { props.date_time } </p>
+    <p className="gig-location"> { props.location } </p>
     </div>
     </>)
 }
