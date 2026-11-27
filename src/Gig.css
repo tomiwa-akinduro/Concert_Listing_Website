@@ -32,3 +32,15 @@
 .gig-location {
   color: #ff4d6d;
 }
+
+.gig-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.gig-card {
+  flex: 1 1 300px;
+  max-width: 400px;
+}

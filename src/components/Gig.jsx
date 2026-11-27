@@ -1,4 +1,5 @@
 import "/src/Gig.css"
+import Favourites from "./Favourites";
 
 const Gig = (props) => {
     return (
@@ -9,6 +10,7 @@ const Gig = (props) => {
     <p className="gig-description"> { props.description } </p>
     <p className="gig-date-time"> { props.date_time } </p>
     <p className="gig-location"> { props.location } </p>
+    <Favourites name={ props.name } />
     </div>
     </>)
 }
